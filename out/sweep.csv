@@ -1,0 +1,11 @@
+escenario,fee_rate,trades,win_rate,pnl,roi,max_dd
+"irreal: ruido independiente, sin latencia",0.0,2163,0.595,266928.23,26.693,-0.306
+"irreal: ruido independiente, sin latencia",0.0625,2163,0.571,73776.33,7.378,-0.367
+"mercado gaussiano ingenuo, sin latencia",0.0,3918,0.557,320151.22,32.015,-0.145
+"mercado gaussiano ingenuo, sin latencia",0.0625,3918,0.556,58089.68,5.809,-0.449
+"mercado gaussiano ingenuo, latencia 1 min",0.0,5658,0.485,-9975.23,-0.998,-0.998
+"mercado gaussiano ingenuo, latencia 1 min",0.0625,5658,0.414,-9999.97,-1.0,-1.0
+"mercado informado, sin latencia",0.0,1568,0.517,31121.57,3.112,-0.494
+"mercado informado, sin latencia",0.0625,1568,0.516,12329.3,1.233,-0.616
+"mercado informado, latencia 1 min",0.0,5655,0.509,-9881.4,-0.988,-0.992
+"mercado informado, latencia 1 min",0.0625,5655,0.435,-9999.93,-1.0,-1.0

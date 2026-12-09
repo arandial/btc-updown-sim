@@ -1,0 +1,9 @@
+# Entorno virtual
+.venv/
+
+# Datos descargados (se regeneran solos al correr los scripts; ~1 GB)
+data/
+
+# Python
+__pycache__/
+*.pyc

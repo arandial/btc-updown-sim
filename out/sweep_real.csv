@@ -1,0 +1,13 @@
+alineacion,half_spread,fee_rate,trades,win_rate,pnl,roi,max_dd
+sin mirar al futuro,0.0,0.0,5919,0.469,-8803.27,-0.88,-0.909
+sin mirar al futuro,0.0,0.05,5919,0.437,-9986.41,-0.999,-0.999
+sin mirar al futuro,0.005,0.0,5897,0.457,-9602.06,-0.96,-0.968
+sin mirar al futuro,0.005,0.05,5897,0.431,-9994.54,-0.999,-1.0
+sin mirar al futuro,0.01,0.0,5863,0.447,-9940.83,-0.994,-0.995
+sin mirar al futuro,0.01,0.05,5863,0.421,-9999.0,-1.0,-1.0
+CON mirar al futuro (error típico),0.0,0.0,5943,0.856,2190519.2,219.052,-0.02
+CON mirar al futuro (error típico),0.0,0.05,5943,0.817,1930266.07,193.027,-0.021
+CON mirar al futuro (error típico),0.005,0.0,5943,0.842,2120404.39,212.04,-0.02
+CON mirar al futuro (error típico),0.005,0.05,5943,0.804,1863910.24,186.391,-0.021
+CON mirar al futuro (error típico),0.01,0.0,5942,0.83,2109918.63,210.992,-0.02
+CON mirar al futuro (error típico),0.01,0.05,5942,0.791,1856595.96,185.66,-0.021

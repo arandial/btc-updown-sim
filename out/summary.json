@@ -1,0 +1,131 @@
+{
+  "config": {
+    "months": 6,
+    "test_months": 2,
+    "market": "informed",
+    "half_spread": 0.01,
+    "fee_rate": 0.0625,
+    "exit": "edge",
+    "latency": 1,
+    "noise_rho": 0.9,
+    "bankroll": 10000.0,
+    "seed": 7,
+    "sweep": true,
+    "out": "out"
+  },
+  "calibration": {
+    "base_rate": 0.24984390580900323,
+    "naive_gaussian": 0.1603444133437531,
+    "bot_tail_model": 0.1602253562340354,
+    "informed_market": 0.1600270260840985
+  },
+  "summary": {
+    "markets": 5952,
+    "skipped": 12,
+    "vetoed": 285,
+    "traded": 5655,
+    "final_bank": 0.07421386496482991,
+    "wins": 2458,
+    "losses": 3197,
+    "win_rate": 0.4346595932802829,
+    "pnl": -9999.925786135029,
+    "roi": -0.9999925786135029,
+    "max_dd": -0.9999938139081075,
+    "fees": 5770.471705366958,
+    "avg_pnl": -1.7683334723492536,
+    "avg_entry": 0.3862033598585324,
+    "sold_early": 0.9405835543766579
+  },
+  "sweep": [
+    {
+      "escenario": "irreal: ruido independiente, sin latencia",
+      "fee_rate": 0.0,
+      "trades": 2163,
+      "win_rate": 0.595,
+      "pnl": 266928.23,
+      "roi": 26.693,
+      "max_dd": -0.306
+    },
+    {
+      "escenario": "irreal: ruido independiente, sin latencia",
+      "fee_rate": 0.0625,
+      "trades": 2163,
+      "win_rate": 0.571,
+      "pnl": 73776.33,
+      "roi": 7.378,
+      "max_dd": -0.367
+    },
+    {
+      "escenario": "mercado gaussiano ingenuo, sin latencia",
+      "fee_rate": 0.0,
+      "trades": 3918,
+      "win_rate": 0.557,
+      "pnl": 320151.22,
+      "roi": 32.015,
+      "max_dd": -0.145
+    },
+    {
+      "escenario": "mercado gaussiano ingenuo, sin latencia",
+      "fee_rate": 0.0625,
+      "trades": 3918,
+      "win_rate": 0.556,
+      "pnl": 58089.68,
+      "roi": 5.809,
+      "max_dd": -0.449
+    },
+    {
+      "escenario": "mercado gaussiano ingenuo, latencia 1 min",
+      "fee_rate": 0.0,
+      "trades": 5658,
+      "win_rate": 0.485,
+      "pnl": -9975.23,
+      "roi": -0.998,
+      "max_dd": -0.998
+    },
+    {
+      "escenario": "mercado gaussiano ingenuo, latencia 1 min",
+      "fee_rate": 0.0625,
+      "trades": 5658,
+      "win_rate": 0.414,
+      "pnl": -9999.97,
+      "roi": -1.0,
+      "max_dd": -1.0
+    },
+    {
+      "escenario": "mercado informado, sin latencia",
+      "fee_rate": 0.0,
+      "trades": 1568,
+      "win_rate": 0.517,
+      "pnl": 31121.57,
+      "roi": 3.112,
+      "max_dd": -0.494
+    },
+    {
+      "escenario": "mercado informado, sin latencia",
+      "fee_rate": 0.0625,
+      "trades": 1568,
+      "win_rate": 0.516,
+      "pnl": 12329.3,
+      "roi": 1.233,
+      "max_dd": -0.616
+    },
+    {
+      "escenario": "mercado informado, latencia 1 min",
+      "fee_rate": 0.0,
+      "trades": 5655,
+      "win_rate": 0.509,
+      "pnl": -9881.4,
+      "roi": -0.988,
+      "max_dd": -0.992
+    },
+    {
+      "escenario": "mercado informado, latencia 1 min",
+      "fee_rate": 0.0625,
+      "trades": 5655,
+      "win_rate": 0.435,
+      "pnl": -9999.93,
+      "roi": -1.0,
+      "max_dd": -1.0
+    }
+  ]
+}
